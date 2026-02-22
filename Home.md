@@ -70,6 +70,8 @@ Batch Inference Demonstration
 
 Dataset: WM-811K Wafer Map Dataset  
 
+Download : [Mirlab](http://mirlab.org/dataSet/public/MIR-WM811K.zip) or [Kaggle](https://www.kaggle.com/datasets/qingyi/wm811k-wafer-map) or [other versions](https://www.kaggle.com/datasets/iamrajanjha/wm811kwafermapimages)
+
 Due to compute and AWS credit constraints:
 
 - A stratified subset (~2000 samples) is used  
